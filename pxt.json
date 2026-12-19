@@ -1,0 +1,28 @@
+{
+    "name": "Kodekoffertene",
+    "description": "",
+    "dependencies": {
+        "core": "*",
+        "radio": "*",
+        "microphone": "*",
+        "OLED-skjerm (SH+SDD)": "github:oysa88/oled-skjerm-sddsh#3b8dc8af79cc1e8f4b876a9e1cfdd775df376d0f",
+        "neopixel": "github:microsoft/pxt-neopixel#v0.7.7",
+        "rfid": "github:oysa88/rfid#92160236fc6a6cf019823d31f311ae967e15208c"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "9.0.13",
+        "targetId": "microbit"
+    },
+    "supportedTargets": [
+        "microbit"
+    ],
+    "preferredEditor": "blocksprj"
+}
